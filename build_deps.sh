@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 
 DEPS_LOCATION=_build/deps
-CPP_DRIVER_REPO=https://github.com/silviucpp/cassandra-cpp-driver.git
+CPP_DRIVER_REPO=https://github.com/apache/cassandra-cpp-driver.git
 CPP_DRIVER_BRANCH=trunk
-CPP_DRIVER_REV=debe67edcc703882bccab17bd0d4d426cd01c675
+CPP_DRIVER_REV=b01f0dcfbec419ffeaee31f9a61f4bc86f790dec
 CPP_DRIVER_DESTINATION=cpp-driver
 
 if [ -f "$DEPS_LOCATION/${CPP_DRIVER_DESTINATION}/build/libcassandra_static.a" ]; then
